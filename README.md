@@ -7,7 +7,7 @@ I am a web developer with passion for pixel-perfect visuals. My career started a
 [oda](https://oda.com) – Norway's leading online grocery store 🚀
 
 #### Projects
-I love creating, so in my spare time I try to find opportunities to make cool things on the web. Here's some my recent projects:
+I love creating, so in my spare time I try to find opportunities to make cool things on the web. Here's some of my recent projects:
 
 - [AimPew](https://aimpew.com)
 - [King of the Town](https://kot.fmoreno.me) (co-author) 
