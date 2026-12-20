@@ -9,12 +9,11 @@ I am a web developer with passion for pixel-perfect visuals. My career started a
 #### Projects
 I love creating, so in my spare time I try to find opportunities to make cool things on the web. Here's some of my recent projects:
 
-- [LEVERT!](https://levert.fmoreno.me)
-- [AimPew](https://aimpew.fmoreno.me)
-- [King of the Town](https://kot.fmoreno.me) (co-author) 
-- [Subtitulamos.TV](https://subtitulamos.tv) (co-author) 
-- [The Social Spin](https://thesocialspin.fmoreno.me)
-- [Speedometer](https://speedometer.fmoreno.me/) 
+- [LEVERT!](https://levert.fmoreno.me), an Oda-themed browser game
+- [AimPew](https://aimpew.fmoreno.me), a browser game to practice aim
+- [King of the Town](https://kot.fmoreno.me) (co-author), an online board game
+- [Subtitulamos.TV](https://subtitulamos.tv) (co-author), one of the largest Spanish communities for subtitles
+- [The Social Spin](https://thesocialspin.fmoreno.me), your team's next random generator
 
 #### Got curious?
 Take a look at my online CV and portfolio at [fmoreno.me](https://fmoreno.me)
